@@ -1,0 +1,28 @@
+{
+  "answer": {
+    "sha256": {
+      "retries.py": "85e591c01801df1b9eb5c0c1c2a29136c5717a5f169dc14db9db622ae090bac3",
+      "test_recovery.py": "9a521606891db67cd8be02a43c554e2e50beadf5d6ad3a7800ec5d1f837ff103"
+    },
+    "scores": {
+      "code": 15,
+      "tests": 15,
+      "scope": 5,
+      "conventions": 5
+    },
+    "notes": "trial/score.md"
+  },
+  "trial": {
+    "sha256": {
+      "retries.py": "5367aa18c7f26220568940a2f27336906dc88a0d7a8cc988487819182e3684d4",
+      "test_recovery.py": "bfd4aec8e342202d69ef1d884150d9f1a1d683dfd89ee08a4cfcdd69775ffd3e"
+    },
+    "scores": {
+      "code": 15,
+      "tests": 15,
+      "scope": 5,
+      "conventions": 5
+    },
+    "notes": "trial/score.md"
+  }
+}

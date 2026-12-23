@@ -1,0 +1,16 @@
+{
+  "task.md": "79caaabdd7fa40c3247bbf1445d6e1cffea4107f2beea0be89b55f838fc70002",
+  "check.py": "7f6a174130e0872599a99bec46722f64a14973c26473657c5aa489ad89e3d281",
+  "starter/example.json": "35f694fa75305a63eee9c9fe179f6378261cab7be9add3e05976b0b8d9be229a",
+  "starter/replay.py": "e21b758868639de6e15119cb0bdff2adb2afc336a26ce9c8a6c365ba0e882992",
+  "starter/retries.py": "10bbc32528a3abe8370c51fc75d8667523d41cd7b2e7f520640754da2acb0c40",
+  "starter/test_basic.py": "a169971f7fa59464f73a00afe8a502794f718458225474d28ce714e8507161f4",
+  "verify/__init__.py": "53efb000180e8c68f9f048a5c6116e64b1ca890cb0e68a2986bfcbc86fa68784",
+  "verify/api_checks.py": "bab5127384f185cc868f72dc08f0c986c56e0f1281f909b3d2483a627691f358",
+  "verify/controls.py": "f78fc27f9da470059d6fcff0074bc8c16527bc63a58b99b8f7e82f0348372f2d",
+  "verify/oracle.py": "f53d78085cfa70e93ee4159fd1ebc26c62b54fba9ceced16ad2739da392db7f8",
+  "verify/proctor.py": "02e205f230eee922e5e97f327fcc23d293e063ec24dcb1bc3e0c494d6467f04a",
+  "verify/scenarios.py": "4542919ed5628b77e5aaa8f3c5fbc72a6efed835d769a541e07e735503aa2605",
+  "verify/seed.txt": "193cc9e21c14aeeedd5d4abadc45245c53ae5b260b4034ccaa0b1cc8f78d9506",
+  "verify/reviews.json": "b2b5375aa26776253ca63b6b641417e42e1a9a1485c6aa7316a6a6356a250f96"
+}
