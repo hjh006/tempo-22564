@@ -1,0 +1,12 @@
+test_growth_and_cap (test_basic.Ordinary.test_growth_and_cap) ... ok
+test_terminal (test_basic.Ordinary.test_terminal) ... ok
+test_deadline_precedes_lexical_order (test_recovery.Recovery.test_deadline_precedes_lexical_order) ... ok
+test_failure_under_pause_cap_and_limit (test_recovery.Recovery.test_failure_under_pause_cap_and_limit) ... ok
+test_growth_before_saturation (test_recovery.Recovery.test_growth_before_saturation) ... ok
+test_overlap_and_restart (test_recovery.Recovery.test_overlap_and_restart) ... ok
+test_resume_before_due_and_same_tick_cancel (test_recovery.Recovery.test_resume_before_due_and_same_tick_cancel) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

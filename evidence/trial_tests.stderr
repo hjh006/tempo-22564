@@ -1,0 +1,15 @@
+test_growth_and_cap (test_basic.Ordinary.test_growth_and_cap) ... ok
+test_terminal (test_basic.Ordinary.test_terminal) ... ok
+test_backlog_order_and_future_deadline (test_recovery.Recovery.test_backlog_order_and_future_deadline) ... ok
+test_cancel_beats_due_and_survives_resume (test_recovery.Recovery.test_cancel_beats_due_and_survives_resume) ... ok
+test_limit_one_and_cancel_running_at_zero (test_recovery.Recovery.test_limit_one_and_cancel_running_at_zero) ... ok
+test_nested_holds_and_same_tick_repause (test_recovery.Recovery.test_nested_holds_and_same_tick_repause) ... ok
+test_pause_at_due_without_reload (test_recovery.Recovery.test_pause_at_due_without_reload) ... ok
+test_release_before_at_and_after_due (test_recovery.Recovery.test_release_before_at_and_after_due) ... ok
+test_reload_while_waiting_is_transparent (test_recovery.Recovery.test_reload_while_waiting_is_transparent) ... ok
+test_stale_reports_exhaustion_and_sparse_clock (test_recovery.Recovery.test_stale_reports_exhaustion_and_sparse_clock) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

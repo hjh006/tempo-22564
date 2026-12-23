@@ -1,0 +1,13 @@
+starter      27/78 blocked=True first=A0 cli=False core=8 edge=8.948
+answer       78/78 blocked=False first=- cli=True core=40 edge=20.000
+early        61/78 blocked=True first=A6 cli=True core=34 edge=16.379
+shift        26/78 blocked=True first=A0 cli=False core=14 edge=7.914
+forget       40/78 blocked=True first=A5 cli=False core=28 edge=9.724
+excess       47/78 blocked=True first=B2 cli=True core=38 edge=9.241
+repeat       40/78 blocked=True first=A5 cli=False core=28 edge=9.724
+release_all  48/78 blocked=True first=A7 cli=True core=38 edge=12.500
+linear       77/78 blocked=True first=X12 cli=True core=40 edge=19.741
+uncapped     46/78 blocked=True first=B2 cli=True core=36 edge=9.241
+trial        78/78 blocked=False first=- cli=True core=40 edge=20.000
+runs/report.json runs/retry_timeline.json
+PASS
